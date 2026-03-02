@@ -1,0 +1,277 @@
+/* a4stylesheet.css
+A4: Intro CSS Fill-in Template
+Instructions: rename this file to styles.css and complete each
+TODO block.
+*/
+
+/* ===== Base styles (mostly done) ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #222;
+  background: #fff;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.container {
+  width: min(1000px, 92%);
+  margin: 0 auto;
+}
+
+/* Make headings consistent */
+h1, h2, h3 {
+  margin: 0 0 0.6rem 0;
+  line-height: 1.2;
+}
+
+/* Give sections breathing room */
+section {
+  padding: 3rem 0;
+}
+
+/* Images should scale nicely */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== Header ===== */
+.site-header {
+  border-bottom: 1px solid #eee;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.brand .dot {
+  /* TODO B (Color): Make the dot a light blue accent color */
+  color: #4da6ff;
+}
+
+.site-nav a {
+  margin-left: 18px;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #444;
+}
+
+/* ===== Hero ===== */
+.hero {
+  /* TODO C (Background image hero): background image + overlay */
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1600&q=60");
+  background-size: cover;
+  background-position: center;
+  min-height: 360px;
+  color: #fff;
+}
+
+.hero-content {
+  /* TODO D (Center content): */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 360px;
+  gap: 0.75rem;
+}
+
+.hero-content h1 {
+  font-size: 44px;
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+
+.hero-content p {
+  max-width: 650px;
+  color: rgba(255,255,255,0.92);
+  margin: 0;
+}
+
+/* ===== Buttons (simple + clean) ===== */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-weight: 700;
+}
+
+.btn-primary {
+  background-color: #4da6ff;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  text-decoration: none;
+  filter: brightness(0.95);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: rgba(255,255,255,0.75);
+  color: #fff;
+}
+
+.btn-outline:hover {
+  text-decoration: none;
+  background: rgba(255,255,255,0.12);
+}
+
+/* ===== Section headings ===== */
+.section-title {
+  font-size: 28px;
+  margin-bottom: 0.75rem;
+}
+
+.section-lead {
+  max-width: 720px;
+  color: #555;
+  margin: 0 0 1.5rem 0;
+}
+
+/* ===== Features (Highlights) ===== */
+.features-row {
+  display: flex;
+  gap: 18px;
+  margin-top: 1.25rem;
+}
+
+.feature {
+  flex: 1;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 1rem;
+  background: #fafafa;
+}
+
+.feature h3 {
+  margin-bottom: 0.35rem;
+  font-size: 18px;
+}
+
+.feature p {
+  margin: 0;
+  color: #555;
+}
+
+/* ===== Featured section ===== */
+.featured-block {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.featured-block .text {
+  flex: 1;
+}
+
+.featured-block .media {
+  flex: 1;
+}
+
+.featured-block img {
+  border-radius: 16px;
+  border: 1px solid #eee;
+}
+
+/* ===== More section ===== */
+.more-grid {
+  display: flex;
+  gap: 18px;
+  margin-top: 1rem;
+}
+
+.card {
+  flex: 1;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 1rem;
+  background: #fff;
+}
+
+.card ul {
+  margin: 0.5rem 0 0 1.2rem;
+}
+
+.card p, .card li {
+  color: #555;
+}
+
+/* ===== Resume ===== */
+.resume-link a {
+  display: inline-block;
+  padding: 0.9rem 1.1rem;
+  border-radius: 12px;
+  border: 1px solid #eee;
+  background: #fafafa;
+  font-weight: 700;
+}
+
+.resume-link a:hover {
+  text-decoration: none;
+  background: #f0f6ff;
+  border-color: #cfe6ff;
+}
+
+/* ===== Footer ===== */
+footer {
+  border-top: 1px solid #eee;
+  padding: 2rem 0;
+  color: #555;
+}
+
+footer .footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 14px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 800px) {
+  .features-row,
+  .featured-block,
+  .more-grid,
+  footer .footer-inner {
+    flex-direction: column;
+  }
+
+  .site-nav a {
+    margin-left: 10px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+}
